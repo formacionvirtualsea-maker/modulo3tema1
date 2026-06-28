@@ -7,8 +7,8 @@
 :root{--a:#001A70;--b:#2283C5;--g:#9CC13A;--o:#F37622;--y:#FCE016}
 *{box-sizing:border-box}
 html,body{margin:0;min-height:100%;width:100%;font-family:Roboto,Arial,sans-serif;overflow:hidden;background:var(--a)}
-#slides{display:flex;min-height:100dvh;align-items:stretch;transition:transform .6s ease}
-.slide{min-width:100vw;min-height:100dvh;height:auto;padding:clamp(20px,3vw,42px);display:grid;grid-template-columns:minmax(320px,1fr) minmax(320px,1fr);gap:32px;align-items:center;background:linear-gradient(135deg,var(--a),var(--b));color:#fff;overflow-y:auto}
+#slides{display:flex;min-height:100dvh;align-items:stretch;transition:transform .6s ease;width:100%;overflow:hidden}
+.slide{min-width:100%;min-height:100dvh;height:auto;padding:clamp(20px,3vw,42px);display:grid;grid-template-columns:minmax(320px,1fr) minmax(320px,1fr);gap:32px;align-items:center;background:linear-gradient(135deg,var(--a),var(--b));color:#fff;overflow-y:auto}
 .slide:nth-child(even){background:linear-gradient(135deg,var(--b),var(--a))}
 .slide>div{max-width:100%}
 img{width:100%;height:auto;max-height:min(60dvh,500px);object-fit:cover;border-radius:18px;display:block}
@@ -22,7 +22,7 @@ ul{padding-left:1.4rem}
 #prev{left:10px}#next{right:10px}
 audio{display:none}
 .quiz label{display:block;margin:8px 0}
-@media(max-width:992px){
+@media(max-width:600px){
 html,body{overflow:auto}
 #slides{display:block}
 .slide{min-width:100%;min-height:auto;display:flex;flex-direction:column;padding:20px;overflow:visible}
@@ -62,7 +62,7 @@ async function p(){try{await bgm.play();}catch(e){}}
 window.addEventListener('load',p);document.addEventListener('click',p,{once:true});
 const slides=[...document.querySelectorAll('.slide')],wrap=document.getElementById('slides'),nav=document.querySelector('.nav');let i=0;
 slides.forEach((_,n)=>{let d=document.createElement('div');d.className='dot';d.onclick=()=>go(n);nav.appendChild(d);});
-function go(n){i=Math.max(0,Math.min(slides.length-1,n));wrap.style.transform=`translateX(-${i*100}vw)`;document.querySelectorAll('.dot').forEach((e,k)=>e.classList.toggle('active',k===i));}
+function go(n){i=Math.max(0,Math.min(slides.length-1,n));wrap.style.transform=`translateX(-${i*100}%)`;document.querySelectorAll('.dot').forEach((e,k)=>e.classList.toggle('active',k===i));}
 go(0);next.onclick=()=>go(i+1);prev.onclick=()=>go(i-1);
 document.addEventListener('keydown',e=>{if(e.key==='ArrowRight')go(i+1);if(e.key==='ArrowLeft')go(i-1);});
 function calificar(){let p=0;if(document.querySelector("input[name=q1]:checked")?.value=='1')p++;if(document.querySelector("input[name=q2]:checked")?.value=='1')p++;if(document.querySelector("input[name=q3]:checked")?.value=='1')p++;document.getElementById('res').innerHTML='Resultado: '+p+'/3';}
