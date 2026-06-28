@@ -1,0 +1,69 @@
+<!DOCTYPE html><html lang='es'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'>
+<title>SEA Suelos</title>
+<link rel='preconnect' href='https://fonts.googleapis.com'>
+<link rel='preconnect' href='https://fonts.gstatic.com' crossorigin>
+<link href='https://fonts.googleapis.com/css2?family=Roboto:wght@400;700;900&display=swap' rel='stylesheet'>
+<style>
+:root{--a:#001A70;--b:#2283C5;--g:#9CC13A;--o:#F37622;--y:#FCE016}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;width:100%;font-family:Roboto,Arial,sans-serif;overflow:hidden;background:var(--a)}
+#slides{display:flex;min-height:100dvh;align-items:stretch;transition:transform .6s ease}
+.slide{min-width:100vw;min-height:100dvh;height:auto;padding:clamp(20px,3vw,42px);display:grid;grid-template-columns:minmax(320px,1fr) minmax(320px,1fr);gap:32px;align-items:center;background:linear-gradient(135deg,var(--a),var(--b));color:#fff;overflow-y:auto}
+.slide:nth-child(even){background:linear-gradient(135deg,var(--b),var(--a))}
+.slide>div{max-width:100%}
+img{width:100%;height:auto;max-height:min(60dvh,500px);object-fit:cover;border-radius:18px;display:block}
+h1{font-size:clamp(2rem,4vw,3.6rem);font-weight:900;margin:.2em 0}
+h2{font-size:clamp(1.4rem,2.5vw,2.2rem);font-weight:400;margin:.2em 0 .8em}
+p,li,label{font-size:clamp(1.05rem,1.4vw,1.3rem);line-height:1.7}
+ul{padding-left:1.4rem}
+.nav{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);display:flex;gap:8px;z-index:9999}
+.dot{width:12px;height:12px;border-radius:50%;background:#fff5;border:2px solid #fff}.active{background:var(--y)}
+.btn{position:fixed;top:50%;transform:translateY(-50%);z-index:9999;font-size:28px;padding:10px 14px}
+#prev{left:10px}#next{right:10px}
+audio{display:none}
+.quiz label{display:block;margin:8px 0}
+@media(max-width:992px){
+html,body{overflow:auto}
+#slides{display:block}
+.slide{min-width:100%;min-height:auto;display:flex;flex-direction:column;padding:20px;overflow:visible}
+img{max-height:320px}
+.nav,.btn{display:none}
+}
+</style></head><body>
+<audio id='bgm' autoplay loop preload='auto'>
+<source src='https://www.dropbox.com/scl/fi/49a75ks3r82xxa0r6oqj1/musica-fondo.mp3?rlkey=1ag90k1gtwxhm6svit2qr6g75&st=oyyk4l78&dl=1' type='audio/mpeg'>
+</audio>
+<div id='slides'><section class='slide'><div><h1>Portada</h1><h2>Conociendo los suelos y su conservación para producir cultivos sostenibles</h2>El suelo es mucho más que tierra. En esta presentación descubrirás cómo conservarlo para producir cultivos sostenibles.</div><div><img src='https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1200&q=80'></div></section>
+<section class='slide'><div><h1>¿Qué es el suelo?</h1><h2>El suelo es un sistema vivo</h2>Está formado por tres componentes: físico, químico y biológico. Un suelo sano conserva agua, aporta nutrientes y favorece mejores cultivos.</div><div><img src='https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&fit=crop&w=1200&q=80'></div></section>
+<section class='slide'><div><h1>Componente físico</h1><h2>Arena, arcilla y limo</h2><ul><li>Evitar la erosión.</li><li>Curvas a nivel.</li><li>Barreras vivas (vetiver).</li><li>Zanjas de infiltración.</li><li>Cobertura vegetal.</li><li>Evitar quemas.</li></ul><b>Beneficios:</b> menos erosión, mayor humedad y mejor desarrollo de raíces.</div><div><img src='https://images.unsplash.com/photo-1463123081488-789f998ac9c4?auto=format&fit=crop&w=1200&q=80'></div></section>
+<section class='slide'><div><h1>Componente químico</h1><h2>Nutrientes para las plantas</h2><ul><li>Aplicar materia orgánica.</li><li>No abusar de fertilizantes químicos.</li><li>Realizar análisis de suelo.</li><li>Encalar cuando sea necesario.</li></ul><b>Beneficios:</b> mejor aprovechamiento de nutrientes, ahorro y cultivos sanos.</div><div><img src='https://images.unsplash.com/photo-1523741543316-beb7fc7023d8?auto=format&fit=crop&w=1200&q=80'></div></section>
+<section class='slide'><div><h1>Componente biológico</h1><h2>Vida en el suelo</h2><ul><li>Lombrices.</li><li>Hongos.</li><li>Bacterias.</li><li>Insectos.</li><li>Aplicar compost y abonos orgánicos.</li><li>Mantener humedad.</li><li>Reducir glifosato.</li></ul><b>Beneficios:</b> suelos fértiles y plantas resistentes.</div><div><img src='https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=1200&q=80'></div></section>
+<section class='slide'><div><h1>El suelo: mucho más que tierra</h1><h2>Resumen</h2><p>El suelo es la base de la producción. Un suelo sano conserva agua, aporta nutrientes y ayuda a producir mejores cultivos.</p></div><div><img src='https://images.unsplash.com/photo-1492496913980-501348b61469?auto=format&fit=crop&w=1200&q=80'></div></section>
+<section class='slide'><div><h1>Buenas prácticas</h1><h2>Recomendaciones</h2><ul><li>Curvas a nivel.</li><li>Barreras vivas.</li><li>Cobertura vegetal.</li><li>Materia orgánica.</li><li>Compost.</li><li>Evitar quemas.</li></ul></div><div><img src='https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&fit=crop&w=1200&q=80'></div></section>
+<section class='slide'><div><h1>Beneficios</h1><h2>¿Qué se logra?</h2><ul><li>Mayor fertilidad.</li><li>Más humedad.</li><li>Menos erosión.</li><li>Mayor producción.</li><li>Ahorro en fertilizantes.</li><li>Agricultura sostenible.</li></ul></div><div><img src='https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1200&q=80'></div></section>
+<section class='slide'><div><h1>Autoevaluación</h1><h2>Comprueba lo aprendido</h2><div class='quiz'>
+<p>1. ¿Cuál componente está formado por arena, arcilla y limo?</p>
+<label><input type='radio' name='q1' value='1'> Físico</label>
+<label><input type='radio' name='q1'> Químico</label>
+<p>2. ¿Qué práctica ayuda a conservar el componente químico?</p>
+<label><input type='radio' name='q2' value='1'> Aplicar materia orgánica</label>
+<label><input type='radio' name='q2'> Quemar residuos</label>
+<p>3. ¿Qué organismo pertenece al componente biológico?</p>
+<label><input type='radio' name='q3' value='1'> Lombriz</label>
+<label><input type='radio' name='q3'> Piedra</label>
+<button onclick='calificar()'>Calificar</button>
+<p id='res'></p></div></div><div><img src='https://images.unsplash.com/photo-1463123081488-789f998ac9c4?auto=format&fit=crop&w=1200&q=80'></div></section>
+<section class='slide'><div><h1>Mensaje final</h1><h2>🌿 Cuidar el suelo es asegurar la producción de la finca.</h2><p>La conservación del suelo protege el ambiente, mejora la productividad y garantiza el bienestar de las familias agricultoras.</p></div><div><img src='https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=1200&q=80'></div></section>
+</div>
+<button id='prev' class='btn'>❮</button><button id='next' class='btn' style='right:10px;position:fixed'>❯</button><div class='nav'></div>
+<script>
+const bgm=document.getElementById('bgm');bgm.volume=.4;
+async function p(){try{await bgm.play();}catch(e){}}
+window.addEventListener('load',p);document.addEventListener('click',p,{once:true});
+const slides=[...document.querySelectorAll('.slide')],wrap=document.getElementById('slides'),nav=document.querySelector('.nav');let i=0;
+slides.forEach((_,n)=>{let d=document.createElement('div');d.className='dot';d.onclick=()=>go(n);nav.appendChild(d);});
+function go(n){i=Math.max(0,Math.min(slides.length-1,n));wrap.style.transform=`translateX(-${i*100}vw)`;document.querySelectorAll('.dot').forEach((e,k)=>e.classList.toggle('active',k===i));}
+go(0);next.onclick=()=>go(i+1);prev.onclick=()=>go(i-1);
+document.addEventListener('keydown',e=>{if(e.key==='ArrowRight')go(i+1);if(e.key==='ArrowLeft')go(i-1);});
+function calificar(){let p=0;if(document.querySelector("input[name=q1]:checked")?.value=='1')p++;if(document.querySelector("input[name=q2]:checked")?.value=='1')p++;if(document.querySelector("input[name=q3]:checked")?.value=='1')p++;document.getElementById('res').innerHTML='Resultado: '+p+'/3';}
+</script></body></html>
